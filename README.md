@@ -72,17 +72,17 @@ Logistic Regression, Random Forest and Gradient Boosting compared on the IBM Tel
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/66M6ZwJkTLYikvhrqZ/giphy.gif" width="230" alt="Debug mode ON" />
+      <img src="https://media.giphy.com/media/66M6ZwJkTLYikvhrqZ/giphy.gif" width="200" alt="Debug mode ON" />
       <br /><b>Debug mode: ON</b>
       <br />A bug appears in production. It chose the wrong developer.
     </td>
     <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/eemPC4yhITcTm/giphy.gif" width="230" alt="Naruto sage mode — training" />
+      <img src="https://media.giphy.com/media/eemPC4yhITcTm/giphy.gif" width="200" alt="Naruto sage mode — training" />
       <br /><b>Training a model</b>
       <br />Outer me: calm sage focus. Inner me: GPU fans screaming.
     </td>
     <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/eary9XmcGDQPqcEOGD/giphy.gif" width="230" alt="Smiling through the pain" />
+      <img src="https://media.giphy.com/media/eary9XmcGDQPqcEOGD/giphy.gif" width="200" alt="Smiling through the pain" />
       <br /><b>"Just one small change"</b>
       <br />— every client, Friday, 6:58 PM.
     </td>
