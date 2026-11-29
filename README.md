@@ -1,10 +1,8 @@
 # Hi, I'm Muhammad Umer (Looka) 👋
 
-### Full-Stack Engineer — React · Next.js · TypeScript
+### AI/ML Engineer — Building Production AI Systems
 
-I build production web applications end to end — UI, APIs, database, deployment — with React, Next.js and TypeScript. 50+ projects shipped for clients in the US and on global projects connected to Australia. I also build AI/ML systems and AI products.
-
-**Open to Frontend / Full-Stack Engineer roles in Lahore** — available to join from mid-December 2026.
+I build AI systems that ship to production — ML forecasting, computer vision, and LLM applications — engineered end to end with Python, FastAPI and PyTorch, and served through production web stacks (React, Next.js, TypeScript). 50+ projects shipped for clients in the US and on global projects connected to Australia.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mumer.info-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://mumer.info)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mumerinfo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mumerinfo/)
@@ -53,10 +51,7 @@ Logistic Regression, Random Forest and Gradient Boosting compared on the IBM Tel
 - **ZehniAI** — AI SaaS product (completed)
 - **Akatsuki** — esports / anime platform (completed)
 - **Annie** — completed product
-- **Passion Academia** — academy learning platform ([passionacademia.ac.pk](https://passionacademia.ac.pk)), plus its Android app on Google Play
-- **KMHQ** — official website for Khalai Makhlooq, an elite Star Citizen organization, built with Next.js ([kmhq.org](https://kmhq.org))
 - **Venta** — a programming language built from scratch: own compiler and toolchain in Rust, native x86-64 backend, self-hosted compiler ([Looka-info/Venta](https://github.com/Looka-info/Venta)). Also VentaNext, a full-stack SSR framework in pure Venta, and `std::gpu` GPU acceleration.
-- **AI Exam-Paper Generator** — built and sold to paying academy customers in Pakistan
 - Also building: mist — C++ game-streaming
 
 ## Skills
@@ -69,7 +64,9 @@ Logistic Regression, Random Forest and Gradient Boosting compared on the IBM Tel
 
 **Workflow:** AI-assisted development — Claude Code (2 years) + Google Antigravity
 
-**Machine Learning:** PyTorch · TensorFlow · Keras · scikit-learn · LightGBM · Hugging Face
+**Machine Learning:** PyTorch · scikit-learn · LightGBM
+
+**LLM Applications:** Claude API · OpenRouter · AI SaaS development
 
 **Data:** Python · NumPy · Pandas · SciPy · SQL · Matplotlib · Plotly · Jupyter
 
@@ -84,7 +81,6 @@ Logistic Regression, Random Forest and Gradient Boosting compared on the IBM Tel
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
@@ -123,11 +119,10 @@ Logistic Regression, Random Forest and Gradient Boosting compared on the IBM Tel
 
 ## Currently
 
-- Applying for Frontend / Full-Stack Engineer roles in Lahore — available from mid-December 2026
 - Extending PlantVision with a FastAPI + Docker serving layer
 - Adding probability calibration and uplift modeling to the churn project
-- Learning LLM applications and retrieval-augmented generation (RAG)
+- Building LLM applications and AI SaaS products
 
 ## Get in Touch
 
-Open to Full-Stack / Frontend Engineer roles in Lahore, and to ML engineering opportunities. Reach me via [LinkedIn](https://www.linkedin.com/in/mumerinfo/) or [mumer.info](https://mumer.info).
+Always up for conversations about AI systems, ML in production, and interesting builds. Reach me via [LinkedIn](https://www.linkedin.com/in/mumerinfo/) or [mumer.info](https://mumer.info).
