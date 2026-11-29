@@ -32,16 +32,16 @@ fuel: Chai and plot twists
 
 ---
 
-## 🏆 Achievements Unlocked
+## 🔋 System Vitals
 
-| Achievement | How |
-|---|---|
-| 🗣️ **Polyglot? No. Language *creator*.** | Designed and built **Venta**, a full programming language — compiler, optimizer, native x86-64 backend, self-hosted |
-| 🎯 **Sharpshooter** | PlantVision hit **99.03%** accuracy across 38 disease classes, calibrated to ECE 0.0040 |
-| 🔮 **Fortune Teller** | DemandCast forecasts demand across **15,053** product–warehouse series |
-| 📦 **Serial Shipper** | **50+ projects** shipped for US and global clients |
-| 🌍 **Open Source Citizen** | 36+ open-source contributions |
-| 🏅 **Award Shelf** | 2 international awards |
+```
+Chai level        ██████████  98%
+Motivation        █████████░  90%
+Code quality      ████████░░  80%
+Sleep             ██░░░░░░░░  20%   (fix scheduled: never)
+Bugs tolerated    █░░░░░░░░░   2%
+Meetings survived ██████████  100%
+```
 
 ---
 
@@ -79,6 +79,31 @@ fuel: Chai and plot twists
 
 ---
 
+## 📜 Patch Notes — Umer, current build
+
+- ✨ **Added:** one (1) programming language, built from scratch
+- 🚀 **Improved:** models now survive contact with production
+- 🐛 **Fixed:** fear of Friday deployments *(fix not verified)*
+- 🗑️ **Removed:** sleep schedule, "quick questions" that take 3 hours
+- ⚠️ **Known issue:** says "one last episode", watches four
+
+---
+
+## 🏆 Achievements Unlocked
+
+🗣️ **Language Creator** — built Venta, a full programming language · 🎯 **Sharpshooter** — a model at 99.03% accuracy · 🔮 **Fortune Teller** — forecasts across 15,053 series · 📦 **Serial Shipper** — 50+ projects for US & global clients · 🌍 **Open Source Citizen** — 36+ contributions · 🏅 **Award Shelf** — 2 international awards
+
+---
+
+## ❓ FAQ (nobody asked)
+
+**Tabs or spaces?** Spaces. This is a hill I will deploy on.
+**Dark mode or light mode?** There is another mode?
+**Best ML model?** The one that's monitored in production.
+**Will you fix it tomorrow?** Tomorrow is where "quick fixes" go to become legacy code.
+
+---
+
 ## 🎒 The Loadout (skills)
 
 **Core:** Python · PyTorch · scikit-learn · LightGBM · FastAPI · MLflow
@@ -99,27 +124,19 @@ fuel: Chai and plot twists
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
 ---
 
-## 📦 The Arsenal (projects, the short version)
+## 🗂️ The Vault (projects — that's it, that's the section)
 
-| Project | One line |
-|---|---|
-| [DemandCast](https://github.com/Looka-info/Production-ML-forecasting-system) | Production ML forecasting — 15,053 series, registry, drift monitoring |
-| [PlantVision](https://github.com/Looka-info/Computer-vision-classifier) | Plant disease classifier — 99.03% accuracy, 38 classes, leakage-audited |
-| [Churn Prediction](https://github.com/Looka-info/Customer-churn-prediction) | Three models compared honestly — the simple one held its own |
-| [Venta](https://github.com/Looka-info/Venta) | A programming language built from scratch, in pure Rust, no LLVM |
+**Flagship:** [Venta](https://github.com/Looka-info/Venta) — I built a programming language from scratch. Start there.
 
-**Also shipped:** ZehniAI (AI SaaS) · Akatsuki (esports/anime) · Annie · VentaNext (SSR framework in pure Venta) · mist (C++ game-streaming, in progress)
+**The rest of the shelf:** [DemandCast](https://github.com/Looka-info/Production-ML-forecasting-system) · [PlantVision](https://github.com/Looka-info/Computer-vision-classifier) · [Churn Prediction](https://github.com/Looka-info/Customer-churn-prediction) · ZehniAI · Akatsuki · Annie · VentaNext · mist
 
-*Want the deep technical write-ups? They're inside each repo — the README there is where the receipts live.*
+*The repos below hold the receipts. This page is for the vibes.*
 
 ---
 
