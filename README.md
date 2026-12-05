@@ -1,57 +1,36 @@
-# 𓆩 Muhammad Umer 𓆪 <sup>`@Looka`</sup>
+<img src="assets/hero.svg" width="100%" alt="LOOKA. Muhammad Umer, AI/ML engineer and full-stack builder." />
+<img src="assets/marquee.svg" width="100%" alt="LLM apps, forecasting, computer vision, full-stack, shipping" />
 
-<p align="center">
-  <img src="https://media1.tenor.com/m/EuEQDG8wmtkAAAAd/angry-glare-anime.gif" width="32%" alt="Monochrome anime boy standing in the rain" />
-  <img src="https://media1.tenor.com/m/FheVDkrE-jkAAAAd/vagabond-rain.gif" width="32%" alt="Vagabond monochrome rain scene" />
-  <img src="https://giffiles.alphacoders.com/196/196084.gif" width="32%" alt="Goodnight Punpun under an umbrella in the rain" />
-</p>
+<img src="assets/about.svg" width="100%" alt="About" />
 
-<p align="center">
-  <b>AI / ML ENGINEER</b> &nbsp;·&nbsp; <b>FULL-STACK BUILDER</b> &nbsp;·&nbsp; <b>ALWAYS EXPERIMENTING</b>
-</p>
+I turn notebooks into working software: predictive models, computer vision and LLM-powered products, taken all the way to production.
 
-<p align="center">
-  <a href="https://mumer.info">⌁ Portfolio</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/mumerinfo/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="https://github.com/Looka-info">GitHub</a>
-</p>
+Most of my best ideas show up after midnight. Most of my best fixes do too.
 
----
+<img src="assets/stack.svg" width="100%" alt="Stack" />
 
-### 🌧️ 01 — A little about me
-
-I build at the intersection of **machine learning and software engineering** — from predictive models and computer vision to LLM-powered apps and full-stack products.
-
-I like taking ideas out of notebooks and turning them into useful, working software.
-
-### 🧠 02 — What I work with
-
-| INTELLIGENCE | ENGINEERING | INTERFACES |
-|:---:|:---:|:---:|
-| Python · PyTorch<br>Scikit-learn · LightGBM<br>MLflow · Computer Vision | FastAPI · Node.js<br>PostgreSQL · Supabase<br>Docker · REST APIs | React · Next.js<br>TypeScript · Tailwind CSS<br>GSAP · Framer Motion |
-
-**LLM layer:** Claude API · OpenRouter
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,react,nextjs,ts,nodejs,postgres,supabase,docker,tailwind,git&theme=dark&perline=6" alt="Technology stack" />
-</p>
-
-### ⚡ 03 — Selected experiments
-
-| PROJECT | THE IDEA |
+| | |
 |:--|:--|
-| [**DemandCast**](https://github.com/Looka-info/Production-ML-forecasting-system) | Machine-learning forecasting system |
+| **models** | `Python` `PyTorch` `Scikit-learn` `LightGBM` `MLflow` `Computer Vision` |
+| **backend** | `FastAPI` `Node.js` `PostgreSQL` `Supabase` `Docker` `REST APIs` |
+| **interface** | `React` `Next.js` `TypeScript` `Tailwind CSS` `GSAP` `Framer Motion` |
+| **llm** | `Claude API` `OpenRouter` |
+
+<img src="assets/work.svg" width="100%" alt="Work" />
+
+| Project | What it does |
+|:--|:--|
+| [**DemandCast**](https://github.com/Looka-info/Production-ML-forecasting-system) | Machine-learning demand forecasting system |
 | [**PlantVision**](https://github.com/Looka-info/Computer-vision-classifier) | Computer-vision plant classifier |
 | [**Venta**](https://github.com/Looka-info/Venta) | A programming language built from scratch |
-| [**Churn Prediction**](https://github.com/Looka-info/Customer-churn-prediction) | Predicting customer churn |
+| [**Churn Prediction**](https://github.com/Looka-info/Customer-churn-prediction) | Predicting which customers leave, and when |
 
-### 🛠️ 04 — The usual loop
+<br/>
 
-`Observe` → `Experiment` → `Build` → `Break` → `Debug` → `Ship` → `Repeat`
+<div align="center">
 
----
+[mumer.info](https://mumer.info) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/mumerinfo/) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/m_umer_xd/)
 
-<p align="center">
-  <i>“One more commit. Then sleep.”</i><br />
-  🌙 &nbsp; Built in Pakistan, usually after midnight.
-</p>
+<img src="assets/rain.gif" width="100%" alt="One more commit. Then sleep." />
+
+</div>
